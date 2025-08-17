@@ -1,0 +1,72 @@
+/* App.css - Estilos específicos da aplicação com tema roxo */
+
+/* Estilos específicos para inputs em foco */
+input:focus,
+textarea:focus {
+  border-color: var(--primary-color) !important;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(107, 70, 193, 0.2);
+}
+
+/* Animações suaves */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Scrollbar personalizada com tema roxo */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gradient-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary-color);
+}
+
+/* Efeitos de hover especiais para links */
+a:hover {
+  color: var(--secondary-color);
+  text-shadow: 0 0 4px rgba(236, 72, 153, 0.3);
+}
+
+/* Seleção de texto com tema roxo */
+::selection {
+  background: rgba(107, 70, 193, 0.2);
+  color: var(--primary-color);
+}
+
+/* Efeito de brilho sutil no h1 */
+h1 {
+  font-size: 2.5rem;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 2px 2px 4px var(--shadow-color);
+  position: relative;
+}
+
+/* Animação sutil para elementos importantes */
+.card,
+.btn {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

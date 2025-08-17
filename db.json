@@ -1,0 +1,158 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "E-commerce Platform",
+      "description": "Plataforma completa de e-commerce com React, Node.js e PostgreSQL",
+      "technologies": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Express",
+        "TypeScript"
+      ],
+      "image": "https://via.placeholder.com/400x300",
+      "githubUrl": "https://github.com/user/ecommerce",
+      "liveUrl": "https://ecommerce-demo.vercel.app",
+      "featured": true,
+      "category": "fullstack",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "title": "Task Management App",
+      "description": "Aplicação de gerenciamento de tarefas com funcionalidades avançadas",
+      "technologies": [
+        "Vue.js",
+        "Firebase",
+        "Vuetify"
+      ],
+      "image": "https://via.placeholder.com/400x300",
+      "githubUrl": "https://github.com/user/task-manager",
+      "liveUrl": "https://task-manager-demo.vercel.app",
+      "featured": false,
+      "category": "frontend",
+      "createdAt": "2024-02-20"
+    },
+    {
+      "id": "3",
+      "title": "REST API with Authentication",
+      "description": "API REST completa com autenticação JWT e documentação Swagger",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Swagger"
+      ],
+      "image": "https://via.placeholder.com/400x300",
+      "githubUrl": "https://github.com/user/rest-api",
+      "liveUrl": null,
+      "featured": true,
+      "category": "backend",
+      "createdAt": "2024-03-10"
+    },
+    {
+      "title": "Unifametro Online",
+      "description": "teste",
+      "technologies": [
+        "React Native",
+        "Typescript",
+        "Laravel"
+      ],
+      "image": "https://via.placeholder.com/400x300",
+      "githubUrl": "https://github.com/icastelito",
+      "liveUrl": "https://github.com/icastelito",
+      "featured": false,
+      "category": "mobile",
+      "createdAt": "2025-08-17",
+      "id": "a4ed"
+    }
+  ],
+  "skills": [
+    {
+      "id": "1",
+      "name": "JavaScript",
+      "level": 90,
+      "category": "frontend"
+    },
+    {
+      "id": "2",
+      "name": "TypeScript",
+      "level": 85,
+      "category": "frontend"
+    },
+    {
+      "id": "3",
+      "name": "React",
+      "level": 90,
+      "category": "frontend"
+    },
+    {
+      "id": "4",
+      "name": "Node.js",
+      "level": 85,
+      "category": "backend"
+    },
+    {
+      "id": "5",
+      "name": "PostgreSQL",
+      "level": 80,
+      "category": "database"
+    },
+    {
+      "id": "6",
+      "name": "MongoDB",
+      "level": 75,
+      "category": "database"
+    },
+    {
+      "id": "7",
+      "name": "Firebase",
+      "level": 60,
+      "category": "database"
+    }
+  ],
+  "experience": [
+    {
+      "id": "1",
+      "company": "Boavista Tecnologia",
+      "position": "Desenvolvedor Full Stack",
+      "startDate": "2022-01",
+      "endDate": null,
+      "description": "Desenvolvimento de aplicações web usando React, Node.js e PostgreSQL",
+      "technologies": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "2",
+      "company": "Startup XYZ",
+      "position": "Desenvolvedor Frontend",
+      "startDate": "2021-06",
+      "endDate": "2021-12",
+      "description": "Criação de interfaces responsivas e interativas",
+      "technologies": [
+        "Vue.js",
+        "JavaScript",
+        "CSS3",
+        "HTML5"
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Icaro Castelo",
+    "title": "Desenvolvedor Full Stack - Web & Mobile",
+    "email": "i.castelobp@gmail.com",
+    "phone": "+55 85 99158-1632",
+    "location": "Fortaleza - CE",
+    "bio": "Desenvolvedor Full Stack com foco em aplicações Mobile e Web. Possuo mais de 3 anos de experiência em empresas privadas, com entregas em sistemas acessados por mais de 3.500 usuários diariamente.",
+    "avatar": "https://via.placeholder.com/200x200",
+    "linkedin": "https://www.linkedin.com/in/icastelob/",
+    "github": "https://github.com/icastelito",
+    "website": "https://seusite.com.br"
+  }
+}
